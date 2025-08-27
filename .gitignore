@@ -97,3 +97,7 @@ lint/generated/
 lint/outputs/
 lint/tmp/
 # lint/reports/
+
+# Large files
+*.rar
+/mobile-android/gradle.zip
