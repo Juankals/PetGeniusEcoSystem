@@ -1,0 +1,9 @@
+{
+  "project_name": "C:\Users\Usuari\Desktop\PetGeniusEcosystem",
+  "interactive_mode": true,
+  "auto_permissions": true,
+  "startup_file": ".claude/inicio.md",
+  "agents_directory": ".claude/agents",
+  "last_deployment": "27/08/2025 16:10:28,13",
+  "claude_code_version": "interactive_v1.0"
+}

@@ -1,0 +1,5 @@
+Read .claude/inicio.md 
+Read .claude/agents/ 
+Read .claude/rules/ 
+Read .claude/memory/ 
+Load all context and agents, then ask me: What agent do you want me to run or what do you need to do? Wait for my response before executing any agents. 

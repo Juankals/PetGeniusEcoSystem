@@ -1,0 +1,34 @@
+# ADVANCED CACHING STRATEGY FOR TOKEN OPTIMIZATION
+
+cache_levels:
+  file_analysis:
+    ttl: 24h
+    invalidate_on: ["file_modified", "dependencies_changed"]
+    storage: ".claude/cache/files/"
+    
+  agent_results:
+    ttl: 12h
+    invalidate_on: ["code_changes", "config_updated"]
+    storage: ".claude/cache/agents/"
+    
+  project_context:
+    ttl: 7d
+    invalidate_on: ["structure_changed", "major_refactor"]
+    storage: ".claude/cache/context/"
+    
+  dependency_audit:
+    ttl: 48h
+    invalidate_on: ["package_updated", "new_dependencies"]
+    storage: ".claude/cache/deps/"
+
+intelligent_caching:
+  similarity_threshold: 0.85
+  context_aware: true
+  incremental_updates: true
+  cross_session_persistence: true
+  
+optimization:
+  token_reduction_target: 60%
+  parallel_cache_checks: true
+  preemptive_loading: true
+  memory_efficient_storage: true

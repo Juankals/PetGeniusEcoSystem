@@ -1,0 +1,11 @@
+{
+  "common_patterns": {
+    "security_issues": [],
+    "performance_bottlenecks": [],
+    "code_smells": [],
+    "bug_patterns": []
+  },
+  "frequency": {},
+  "false_positives": [],
+  "last_updated": ""
+}

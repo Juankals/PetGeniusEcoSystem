@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Data extraction rules for PetGenius - Security optimized
+   Controls data backup and device transfer for Android 12+
+   See https://developer.android.com/about/versions/12/backup-restore#xml-changes
+-->
+<data-extraction-rules>
+    <cloud-backup>
+        <!-- Include general app data but exclude sensitive information -->
+        <include domain="sharedpref" path="."/>
+        <exclude domain="sharedpref" path="datastore/"/>
+        
+        <!-- Exclude databases containing sensitive data -->
+        <exclude domain="database" path="."/>
+        
+        <!-- Exclude cache and temporary files -->
+        <exclude domain="cache" path="."/>
+        
+        <!-- Include app files but exclude sensitive directories -->
+        <include domain="file" path="."/>
+        <exclude domain="file" path="sensitive/"/>
+    </cloud-backup>
+    
+    <device-transfer>
+        <!-- More restrictive rules for device transfers -->
+        <exclude domain="sharedpref" path="datastore/"/>
+        <exclude domain="database" path="."/>
+        <exclude domain="cache" path="."/>
+        <exclude domain="file" path="sensitive/"/>
+    </device-transfer>
+</data-extraction-rules>

@@ -1,0 +1,21 @@
+# Claude Code Auto-Permissions Configuration
+# This eliminates permission prompts for interactive operation
+
+permissions:
+  auto_approve: true
+  read_files: always_allow
+  edit_files: always_allow
+  bash_commands: always_allow
+  web_access: always_allow
+  create_files: always_allow
+
+interactive_mode:
+  enabled: true
+  proactive_analysis: true
+  auto_start_on_code_detect: false
+  continuous_monitoring: false
+
+startup:
+  read_startup_file: ".claude/inicio.md"
+  load_agents_automatically: true
+  activate_memory_system: true

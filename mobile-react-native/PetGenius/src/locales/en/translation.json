@@ -1,0 +1,29 @@
+{
+  "training": {
+    "header": "Training Module",
+    "progressTitle": "Your Progress",
+    "progressText": "{{completed}} of {{total}} completed",
+    "badgesTitle": "Badges Earned",
+    "challengeTitle": "Daily Challenge",
+    "exploreTitle": "Explore Workouts"
+  },
+  "nutrition": {
+    "header": "Nutrition Module"
+  },
+  "breedID": {
+    "header": "Breed Identification",
+    "prompt": "Upload a photo of your pet for our AI to analyze.",
+    "button": "📸 Upload Photo",
+    "loading": "Analyzing image...",
+    "resultHeader": "Analysis Result",
+    "manualLabel": "Not correct? Enter breed manually:",
+    "manualPlaceholder": "E.g., Labrador and Shepherd mix",
+    "retryButton": "Analyze another photo"
+  },
+  "navigation": {
+    "training": "Training",
+    "nutrition": "Nutrition",
+    "breedID": "Breed",
+    "assistant": "Assistant"
+  }
+}

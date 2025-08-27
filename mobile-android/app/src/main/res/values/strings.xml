@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">PetGenius V2</string>
+    
+    <!-- Navigation -->
+    <string name="navigation_training">Entrenamiento</string>
+    <string name="navigation_nutrition">Nutrición</string>
+    <string name="navigation_breed_id">Identificar Raza</string>
+    <string name="navigation_assistant">Asistente</string>
+    
+    <!-- Login Screen -->
+    <string name="login_title">Bienvenido a PetGenius</string>
+    <string name="login_subtitle">Tu compañero para el cuidado de mascotas</string>
+    <string name="username_hint">Usuario</string>
+    <string name="password_hint">Contraseña</string>
+    <string name="login_button">Iniciar Sesión</string>
+    <string name="login_demo_button">Usar Modo Demo</string>
+    <string name="login_error">Error en el login</string>
+    
+    <!-- Training Screen -->
+    <string name="training_title">Entrenamiento</string>
+    <string name="training_progress">Progreso: %1$d/%2$d ejercicios completados</string>
+    <string name="training_badges">Medallas Obtenidas</string>
+    
+    <!-- Nutrition Screen -->
+    <string name="nutrition_title">Nutrición</string>
+    <string name="recipe_ingredients">Ingredientes:</string>
+    <string name="recipe_instructions">Instrucciones:</string>
+    <string name="recipe_for">Para: %1$s</string>
+    <string name="recipe_prep_time">Tiempo: %1$s</string>
+    
+    <!-- Breed ID Screen -->
+    <string name="breed_id_title">Identificador de Razas</string>
+    <string name="select_image">Seleccionar Imagen</string>
+    <string name="identify_breed">Identificar Raza</string>
+    <string name="breed_confidence">Confianza: %1$.1f%%</string>
+    <string name="mixed_breed_question">¿Tu mascota es mestiza? Introduce las razas:</string>
+    <string name="mixed_breed_hint">Ej: Labrador, Pastor Alemán</string>
+    <string name="get_mixed_info">Obtener Información</string>
+    
+    <!-- Assistant Screen -->
+    <string name="assistant_title">Asistente Virtual</string>
+    <string name="message_hint">Escribe tu consulta...</string>
+    <string name="send_button">Enviar</string>
+    
+    <!-- Terms and Conditions -->
+    <string name="terms_title">Términos y Privacidad</string>
+    <string name="terms_content_description">Términos y condiciones. Contenido desplazable. Desliza para ver más información.</string>
+    <string name="terms_checkbox_description">Casilla de verificación para aceptar términos y condiciones</string>
+    <string name="terms_checkbox_label">Acepto los términos y condiciones</string>
+    <string name="terms_accepted_state">Términos aceptados</string>
+    <string name="terms_not_accepted_state">Términos no aceptados</string>
+    <string name="terms_toggle_action">Alternar aceptación de términos y condiciones</string>
+    <string name="terms_button_disabled">Botón deshabilitado. Acepta los términos y condiciones para continuar</string>
+    <string name="terms_button_processing">Procesando aceptación de términos...</string>
+    <string name="terms_button_enabled">Aceptar términos y condiciones para continuar</string>
+    <string name="terms_processing">Procesando...</string>
+    <string name="terms_scroll_up">Hay más contenido arriba</string>
+    <string name="terms_scroll_down">Hay más contenido abajo</string>
+    <string name="shield_icon_description">Icono de seguridad y privacidad</string>
+    <string name="close_error">Cerrar</string>
+
+    <!-- General -->
+    <string name="loading">Cargando...</string>
+    <string name="error">Error</string>
+    <string name="retry">Reintentar</string>
+    <string name="accept">Aceptar</string>
+    <string name="cancel">Cancelar</string>
+</resources>

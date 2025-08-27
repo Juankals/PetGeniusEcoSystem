@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+   Backup rules for PetGenius - Security optimized
+   Excludes sensitive data from cloud backup
+   See https://developer.android.com/guide/topics/data/autobackup
+-->
+<full-backup-content>
+    <!-- Include general app preferences -->
+    <include domain="sharedpref" path="."/>
+    
+    <!-- Exclude sensitive authentication data -->
+    <exclude domain="sharedpref" path="datastore/"/>
+    
+    <!-- Exclude any database files containing sensitive data -->
+    <exclude domain="database" path="."/>
+    
+    <!-- Exclude cache and temporary files -->
+    <exclude domain="cache" path="."/>
+    
+    <!-- Include application files but exclude sensitive directories -->
+    <include domain="file" path="."/>
+    <exclude domain="file" path="sensitive/"/>
+</full-backup-content>

@@ -1,0 +1,29 @@
+{
+  "training": {
+    "header": "Módulo de Entrenamiento",
+    "progressTitle": "Tu Progreso",
+    "progressText": "{{completed}} de {{total}} completados",
+    "badgesTitle": "Insignias Obtenidas",
+    "challengeTitle": "Desafío Diario",
+    "exploreTitle": "Explorar Entrenamientos"
+  },
+  "nutrition": {
+    "header": "Módulo de Nutrición"
+  },
+  "breedID": {
+    "header": "Identificación de Raza",
+    "prompt": "Sube una foto de tu mascota para que nuestra IA la analice.",
+    "button": "📸 Subir Foto",
+    "loading": "Analizando imagen...",
+    "resultHeader": "Resultado del Análisis",
+    "manualLabel": "¿No es correcto? Introduce la raza manualmente:",
+    "manualPlaceholder": "Ej: Mezcla de Labrador y Pastor",
+    "retryButton": "Analizar otra foto"
+  },
+  "navigation": {
+    "training": "Entrenamiento",
+    "nutrition": "Nutrición",
+    "breedID": "Raza",
+    "assistant": "Asistente"
+  }
+}

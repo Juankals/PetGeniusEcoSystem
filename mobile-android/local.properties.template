@@ -1,0 +1,5 @@
+# Copia este archivo como local.properties y añade tus API keys reales
+# NO COMMITEAR local.properties - está en .gitignore
+
+# Claude API Key (obtener de https://console.anthropic.com)
+CLAUDE_API_KEY=sk-ant-api03-[KEY_AQUI]

@@ -1,0 +1,84 @@
+# CLAUDE CODE AUTONOMOUS AGENTS CONFIGURATION - ELITE
+# Multi-agent orchestration with intelligent selection and unlimited token optimization
+
+agents:
+  total_count: 14
+  categories:
+    security_quality:
+      - security-reviewer
+      - bug-finder  
+      - dependencies-auditor
+      
+    architecture_performance:
+      - tech-lead-advisor
+      - performance-optimizer
+      - devops-code-reviewer
+      
+    api_database:
+      - api-contract-validator
+      - database-schema-reviewer
+      
+    ux_code:
+      - ux-reviewer
+      - code-simplifier
+      - software-architect-planner
+      
+    testing_documentation:
+      - test-writer
+      - code-documenter
+      - code-generator
+
+  execution_phases:
+    - phase: "critical_analysis"
+      agents: ["security-reviewer", "bug-finder", "dependencies-auditor"]
+      parallel: true
+      condition: "always"
+      priority: "P0"
+      
+    - phase: "architecture_review"
+      agents: ["tech-lead-advisor", "software-architect-planner", "devops-code-reviewer"]
+      parallel: true
+      condition: "major_changes || new_architecture || refactoring"
+      priority: "P0"
+      
+    - phase: "technical_validation"
+      agents: ["api-contract-validator", "database-schema-reviewer", "performance-optimizer"]
+      parallel: true
+      condition: "api_changes || db_changes || performance_critical"
+      priority: "P1"
+      
+    - phase: "quality_assurance"
+      agents: ["ux-reviewer", "code-simplifier", "test-writer"]
+      parallel: true
+      condition: "frontend_changes || code_complexity_high || missing_tests"
+      priority: "P1"
+      
+    - phase: "documentation_generation"
+      agents: ["code-documenter", "code-generator"]
+      parallel: true
+      condition: "public_api_changes || deployment_ready || boilerplate_detected"
+      priority: "P2"
+
+elite_optimization:
+  unlimited_tokens: true
+  dynamic_allocation: true
+  context_aware_selection: true
+  incremental_analysis: true
+  memory_based_skipping: true
+  ml_pattern_learning: true
+  
+intelligent_routing:
+  frontend_critical: ["security-reviewer", "ux-reviewer", "performance-optimizer", "api-contract-validator", "test-writer"]
+  backend_enterprise: ["security-reviewer", "bug-finder", "performance-optimizer", "api-contract-validator", "database-schema-reviewer", "devops-code-reviewer"]
+  refactoring_major: ["tech-lead-advisor", "security-reviewer", "code-simplifier", "test-writer", "code-documenter"]
+  security_critical: ["security-reviewer", "bug-finder", "dependencies-auditor"]
+  legacy_migration: ["software-architect-planner", "tech-lead-advisor", "dependencies-auditor", "security-reviewer"]
+  new_architecture: ["software-architect-planner", "tech-lead-advisor", "devops-code-reviewer", "performance-optimizer"]
+  api_development: ["api-contract-validator", "security-reviewer", "performance-optimizer", "test-writer", "code-documenter"]
+
+project_detection:
+  auto_detect_type: true
+  risk_assessment: true
+  change_scope_analysis: true
+  technology_stack_analysis: true
+  session_learning: true

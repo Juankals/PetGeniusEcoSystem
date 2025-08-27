@@ -1,0 +1,10 @@
+{
+  "total_analyses": 0,
+  "tokens_saved": 0,
+  "cache_hits": 0,
+  "cache_misses": 0,
+  "avg_execution_time": 0,
+  "most_efficient_agents": [],
+  "least_efficient_agents": [],
+  "optimization_suggestions": []
+}

@@ -1,0 +1,16 @@
+refactor: Switch to synchronous SQLAlchemy and add breed models
+
+This commit refactors the entire application from an asynchronous to a synchronous SQLAlchemy setup. This change was necessary to resolve a persistent `greenlet_spawn` error that occurred when creating entities with relationships.
+
+The synchronous approach, while theoretically less scalable under massive load, provides greater stability, simplicity, and easier debugging for the current needs of the project.
+
+Key changes include:
+- Replaced `create_async_engine` with `create_engine`.
+- Converted all `async` repository and endpoint functions to synchronous.
+- Removed the `aiosqlite` dependency.
+
+Additionally, this commit introduces the following features:
+- **Pet Breed Associations:** Pets can now be associated with multiple breeds, each with a specific percentage. New models (`Breed`, `PetBreedAssociation`), schemas, and CRUD functions have been added.
+- **Multiple Pet Photos:** The `Pet` model now supports two photo URLs (`photo_url_frontal` and `photo_url_profile`).
+
+Finally, a `.gitignore` file has been added to exclude database files and Python cache, and a `test_logic.py` script has been created to verify the database operations.

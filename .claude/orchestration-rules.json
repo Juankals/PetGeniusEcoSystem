@@ -1,0 +1,169 @@
+{
+  "system_info": {
+    "name": "Claude Code Elite Multi-Agent System",
+    "version": "2.0",
+    "total_agents": 14,
+    "last_updated": "2025-08-25"
+  },
+  
+  "pipeline": {
+    "phases": [
+      {
+        "name": "immediate_security_scan",
+        "agents": ["security-reviewer", "bug-finder", "dependencies-auditor"],
+        "condition": "always",
+        "parallel": true,
+        "timeout": "3min",
+        "priority": "P0",
+        "critical_stop": true,
+        "description": "Critical security analysis - always execute first"
+      },
+      {
+        "name": "architectural_review",
+        "agents": ["tech-lead-advisor", "software-architect-planner"],
+        "condition": "major_changes || refactoring_detected || new_architecture",
+        "parallel": false,
+        "timeout": "4min",
+        "priority": "P0",
+        "description": "Strategic architectural guidance - execute before implementation"
+      },
+      {
+        "name": "devops_infrastructure_review",
+        "agents": ["devops-code-reviewer"],
+        "condition": "ci_cd_changes || deployment_config || infrastructure_changes",
+        "parallel": false,
+        "timeout": "3min",
+        "priority": "P0"
+      },
+      {
+        "name": "context_specific_analysis",
+        "condition": "conditional_routing",
+        "parallel": true,
+        "timeout": "5min",
+        "priority": "P1",
+        "routes": {
+          "frontend_critical": ["ux-reviewer", "performance-optimizer", "api-contract-validator"],
+          "backend_enterprise": ["database-schema-reviewer", "performance-optimizer", "api-contract-validator"],
+          "api_heavy": ["api-contract-validator", "performance-optimizer", "security-reviewer"],
+          "database_intensive": ["database-schema-reviewer", "performance-optimizer", "security-reviewer"],
+          "critical_security": ["security-reviewer", "dependencies-auditor", "bug-finder"],
+          "legacy_refactor": ["code-simplifier", "test-writer", "dependencies-auditor"],
+          "new_feature_development": ["test-writer", "code-documenter", "ux-reviewer"]
+        }
+      },
+      {
+        "name": "quality_assurance",
+        "agents": ["test-writer", "code-simplifier"],
+        "condition": "no_critical_issues && (new_code || refactoring)",
+        "parallel": true,
+        "timeout": "4min",
+        "priority": "P1"
+      },
+      {
+        "name": "documentation_and_generation",
+        "agents": ["code-documenter", "code-generator"],
+        "condition": "deployment_ready || public_api_changes || boilerplate_detected",
+        "parallel": true,
+        "timeout": "3min",
+        "priority": "P2"
+      }
+    ]
+  },
+  
+  "intelligent_routing": {
+    "detection_patterns": {
+      "frontend_indicators": [
+        ".jsx", ".tsx", ".vue", ".svelte", ".css", ".scss", ".sass", ".less",
+        "package.json with react/vue/angular/svelte",
+        "components/", "pages/", "layouts/", "styles/"
+      ],
+      "backend_indicators": [
+        ".py", ".js", ".ts", ".go", ".java", ".cs", ".rs", ".php", ".rb",
+        "server/", "api/", "controllers/", "models/", "services/",
+        "requirements.txt", "go.mod", "pom.xml", "Cargo.toml"
+      ],
+      "database_indicators": [
+        ".sql", "migrations/", "schemas/", "seeds/", "database/",
+        "models/", "entities/", "repositories/", "queries/"
+      ],
+      "devops_indicators": [
+        ".yml", ".yaml", "Dockerfile", "docker-compose", ".github/workflows/",
+        "terraform/", "k8s/", "kubernetes/", "helm/", "ci/", "cd/"
+      ],
+      "critical_security_indicators": [
+        "auth", "security", "payment", "admin", "privilege", "token",
+        "password", "secret", "key", "certificate", "crypto"
+      ],
+      "legacy_indicators": [
+        "deprecated", "TODO: refactor", "FIXME", "HACK", "old_", "legacy_",
+        "outdated", "needs_update", "technical_debt"
+      ]
+    },
+    
+    "priority_matrix": {
+      "P0_critical": {
+        "security_vulnerabilities": ["security-reviewer", "bug-finder"],
+        "architecture_changes": ["tech-lead-advisor", "software-architect-planner"],
+        "breaking_api_changes": ["api-contract-validator", "tech-lead-advisor"],
+        "database_migrations": ["database-schema-reviewer", "security-reviewer"]
+      },
+      "P1_important": {
+        "performance_issues": ["performance-optimizer"],
+        "ux_accessibility": ["ux-reviewer"],
+        "test_coverage": ["test-writer"],
+        "code_complexity": ["code-simplifier"]
+      },
+      "P2_enhancement": {
+        "documentation_missing": ["code-documenter"],
+        "boilerplate_generation": ["code-generator"],
+        "dependency_updates": ["dependencies-auditor"]
+      }
+    }
+  },
+  
+  "execution_rules": {
+    "critical_stop_conditions": [
+      "CVSS_score > 7.0",
+      "authentication_bypass_detected",
+      "sql_injection_vulnerability",
+      "xss_vulnerability",
+      "privilege_escalation_risk"
+    ],
+    
+    "parallel_execution_limits": {
+      "max_concurrent_agents": 6,
+      "memory_threshold_mb": 2048,
+      "cpu_threshold_percent": 80
+    },
+    
+    "agent_dependencies": {
+      "tech-lead-advisor": {
+        "must_run_before": ["code-simplifier", "software-architect-planner"],
+        "recommended_after": ["security-reviewer"]
+      },
+      "security-reviewer": {
+        "must_run_before": ["all_others"],
+        "blocks_on_critical": true
+      },
+      "software-architect-planner": {
+        "must_run_before": ["devops-code-reviewer", "performance-optimizer"],
+        "requires_approval": "major_architecture_changes"
+      }
+    },
+    
+    "success_criteria": {
+      "security_passed": "no_critical_vulnerabilities",
+      "performance_acceptable": "response_time < 200ms && memory_usage < threshold",
+      "test_coverage": "coverage >= 85%",
+      "documentation_complete": "all_public_apis_documented"
+    }
+  },
+  
+  "adaptive_learning": {
+    "pattern_recognition": true,
+    "agent_effectiveness_tracking": true,
+    "route_optimization": true,
+    "false_positive_reduction": true,
+    "context_memory_retention": "30_days"
+  }
+}
